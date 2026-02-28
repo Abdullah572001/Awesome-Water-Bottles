@@ -1,0 +1,11 @@
+.cart{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.cart img{
+    width: 120px;
+    border-radius: 10px;
+    height: auto;
+    object-fit: cover;
+}
